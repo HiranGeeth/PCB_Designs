@@ -1,0 +1,20 @@
+### Footprint positions - created on 2026-12-06T18:14:33+0530 ###
+### Printed by KiCad version 9.0.3
+## Unit = mm, Angle = deg.
+## Side : top
+# Ref     Val                 Package                                             PosX       PosY       Rot  Side
+C1        100n                C_0603_1608Metric                               127.4500   -79.1100   45.0000  top
+C6        100n                C_0603_1608Metric                               133.5175   -92.4500  180.0000  top
+C8        1u                  C_0603_1608Metric                               139.6500  -102.8800    0.0000  top
+D1        LED_YELLOW          LED_0201_0603Metric_Pad0.64x0.40mm_HandSolder   138.9100   -77.0400   90.0000  top
+D2        LED_GREEN           LED_0201_0603Metric_Pad0.64x0.40mm_HandSolder   138.5300   -80.6300    0.0000  top
+J2        Conn_01x14          PinHeader_1x14_P2.54mm_Vertical                 119.9600   -70.4000    0.0000  top
+J4        M20-9980345         PinHeader_2x03_P2.54mm_Vertical                 129.9500   -73.7900   90.0000  top
+R3        1k                  R_0201_0603Metric_Pad0.64x0.40mm_HandSolder     138.5000   -72.7000  180.0000  top
+R4        1k                  R_0201_0603Metric_Pad0.64x0.40mm_HandSolder     138.4900   -81.9100  180.0000  top
+R5        1k                  R_0201_0603Metric_Pad0.64x0.40mm_HandSolder     136.6500   -92.0300    0.0000  top
+SW1       B3U-1000PM          SW_SPST_B3U-1000P                               140.4700   -94.7500   90.0000  top
+U2        NCP1117-5.0_SOT223  SOT-223-3_TabPin2                               132.5325   -99.7900  -90.0000  top
+U3        ATMEGA328P-MU       VQFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm            132.4840   -85.4300  135.0000  top
+Y1        CSTNE16M0V530000R0  Resonator_SMD_Murata_CSTxExxV-3Pin_3.0x1.1mm    138.8407   -88.6393   45.0000  top
+## End
